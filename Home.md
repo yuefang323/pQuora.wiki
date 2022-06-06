@@ -1,9 +1,9 @@
 Welcome to the Pquora wiki!
 
-## MVP Feature List
+## MVP Feature List(./mvp-feature-list)
 
-## User Stories
+## User Stories(./user-stories)
 
-## Database Schema
+## Database Schema(./database-schema)
 
-## Wireframes
+## Wireframes(./wireframes)
