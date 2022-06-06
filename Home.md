@@ -1,4 +1,4 @@
-Welcome to the Pquora wiki!
+Welcome to the Pquora wiki, a [Quora](https://www.quora.com/) clone!
 
 ## [MVP Feature List](./MVP-feature-list)
 List of features needed for the minimum viable product, MVP
