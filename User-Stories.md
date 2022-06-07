@@ -18,7 +18,7 @@
 - [ ] If my information does not match, I get an error message "Invalid user information".
 
 ### 1.3) Demo Login
-* As an unregistered and unauthorized user, I would like a button on both the signup and login pages to allow me to visit the site as a guest without signing up or logging in.
+* As an unregistered and unauthorized user, I would like a button on the splash page to allow me to visit the site as a guest without signing up or logging in.
 
 **Acceptance Criteria**
 - [ ] I can click on a Demo Login button to log me in and allow me access as a logged in user.
