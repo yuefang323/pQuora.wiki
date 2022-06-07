@@ -44,5 +44,28 @@
 - As a logged in user, I would like to read/browse questions and their related answers inside the database. 
 
 **Acceptance Criteria**
-- [ ] I am able to read all questions  
+- [ ] I am able to read all questions and their related answers inside the database. 
+
+### 2.3) Update Questions 
+- As a logged in user, I would like to update questions that I posted. 
+
+**Acceptance Criteria**
+- [ ] I can only find an edit button on questions that I posted. 
+- [ ] For questions that created by other users, I cannot find any button to edit those questions. 
+- [ ] Upon clicking the "edit" button, a pop-up form pre-populated with the question info. It also has a "submit" and a "Cancel" button. 
+- [ ] Upon clicking the "submit" button, if there is any invalid data, errors and instructions to correct those errors should be displayed for me. 
+- [ ] If the above submission is without any error, I can see the updated info of the question.
+- [ ] Upon clicking the "cancel" button, I am back to the question page and the question remains the same. 
+
+### 2.4) Delete Questions 
+- As a logged in user, I would like to be able to delete questions that I posted. 
+
+**Acceptance Criteria**
+- [ ] On the question page, if I am the question owner, I can find a delete button to delete that question.
+- [ ] When I click the delete button, an alert window pops out to tell me about the side effects, like risks of losing all data. The window should also have two buttons, “Confirm” and “Cancel”.
+- [ ] Upon clicking the “Confirm” button, I delete the question successfully.
+- [ ] Upon clicking the “Cancel” button, I’m back to the previous page and the question remains the same.
+
+
+
 
