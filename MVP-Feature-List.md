@@ -17,6 +17,6 @@
 - A logged in user can update their own answers. 
 - A logged in user can delete their own answers.  
 
-## 5. Tags 
+## 5. Bonus - Tags 
 - A logged in user can add a tag to questions he posted. 
 - A logged in user can read questions by tags
