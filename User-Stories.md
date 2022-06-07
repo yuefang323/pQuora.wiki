@@ -1,1 +1,48 @@
-user stories 
+## 1. Users 
+### 1.1) Create/Signup 
+- As a user, I would like to access the functionalities provided by Pquora. 
+
+**Acceptance Criteria**
+- [ ] At the splash page, I would like to Sign up with Pquora to access the functionalities.
+- [ ] I can click the Login button, which will direct me to sign up page.
+- [ ] I need to fill out my username(unique), email(unique) and password.
+- [ ] At the bottom of sign up page, there is also a shortcut link to login page.
+- [ ] If the email or username is not unique, I get an error message saying it already exists.
+
+### 1.2) Login
+* As a registered user, I would like to be able to log in.
+
+**Acceptance Criteria**
+- [ ] At the splash page, there is a floating Login section. 
+- [ ] I need to enter my email and password to login.
+- [ ] If my information does not match, I get an error message "Invalid user information".
+
+### 1.3) Demo Login
+* As an unregistered and unauthorized user, I would like a button on both the signup and login pages to allow me to visit the site as a guest without signing up or logging in.
+
+**Acceptance Criteria**
+- [ ] I can click on a Demo Login button to log me in and allow me access as a logged in user.
+
+### 1.4) Logout
+* As a logged in user, I would like to be able to log out.
+
+**Acceptance Criteria**
+- [ ] The logout button is at the top right side of nav bar.
+- [ ] Clicking on the logout icon will log me out and take me to login/splash page.
+
+## 2. Questions
+### 2.1) Create Questions 
+- As a logged in user, I would like to post a new question. 
+
+**Acceptance Criteria**
+- [ ] At the question page, I would like to find a text box to input my question. 
+- [ ] Once click the submit button, I am able to post my question. 
+- [ ] I can find a cancel button to cancel creating the question. Upon clicking this button, I'm redirected to the home page. 
+- [ ] If I did not input any question but click the submit button, an error message should be displayed. 
+
+### 2.2) Read Questions 
+- As a logged in user, I would like to read/browse questions and their related answers inside the database. 
+
+**Acceptance Criteria**
+- [ ] I am able to read all questions  
+
