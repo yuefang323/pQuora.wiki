@@ -1,4 +1,4 @@
-## 1. User : new account creating, login/out, guest/demo login
+## 1. Users: new account creating, login/out, guest/demo login
 - A user can sign up, log in, and log out.
 - A user can use a demo log in to try the site.
 - A user is required to login to use any of the functionalities.
