@@ -2,10 +2,10 @@
 
 ## `users table`
 | column names  | data type     | details|
-| ------------- |:-------------:| -----: |
-| id            | integer       | PK, not null |
-| userName      | string(4, 30) | unique, not null |
-| email         | string(255)   | unique, not null |
+| ------------- |:--------------| :------|
+| id            | integer       | not null, PK |
+| userName      | string(4, 30) | not null, unique |
+| email         | string(255)   | not null, unique |
 | hashedPassword| string(255)   | not null |
 | createdAt     | datetime      | not null |
 | updatedAt     | datetime      | not null |
@@ -13,11 +13,11 @@
 
 ## `questions table`
 | column names  | data type     | details|
-| ------------- |:-------------:| -----: |
-| id            | integer       | PK, not null |
+| ------------- |:--------------| :------|
+| id            | integer       | not null, PK |
 | content       | text          | not null |
-| ownerId       | integer       | foreign key, not null |
-| tagId         | integer       | foreign key, not null |
+| ownerId       | integer       | not null, foreign key |
+| tagId         | integer       | not null, foreign key |
 | createdAt     | datetime      | not null |
 | updatedAt     | datetime      | not null |
 * `ownerId` references `users` table
@@ -26,11 +26,11 @@
 
 ## `answers table`
 | column names  | data type     | details|
-| ------------- |:-------------:| -----: |
-| id            | integer       | PK, not null |
+| ------------- |:--------------| :------|
+| id            | integer       | not null, PK |
 | answer        | text          | not null |
-| userId        | integer       | foreign key, not null |
-| questionId    | integer       | foreign key, not null |
+| userId        | integer       | not null, foreign key |
+| questionId    | integer       | not null, foreign key |
 | createdAt     | datetime      | not null |
 | updatedAt     | datetime      | not null |
 * `userId` references `users` table
@@ -39,9 +39,9 @@
 
 ## `tags table`
 | column names  | data type     | details|
-| ------------- |:-------------:| -----: |
-| id            | integer       | PK, not null |
-| tagName       | string(20)    | unique, not null |
+| ------------- |:--------------| :------|
+| id            | integer       | not null, PK |
+| tagName       | string(20)    | not null, unique |
 | createdAt     | datetime      | not null |
 | updatedAt     | datetime      | not null |
 
