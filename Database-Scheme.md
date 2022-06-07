@@ -20,6 +20,8 @@
 | tagId         | integer       | foreign key, not null |
 | createdAt     | datetime      | not null |
 | updatedAt     | datetime      | not null |
+* `ownerId` references `users` table
+* `tagId` references `tags` table
 
 
 ## `answers table`
@@ -31,13 +33,15 @@
 | questionId    | integer       | foreign key, not null |
 | createdAt     | datetime      | not null |
 | updatedAt     | datetime      | not null |
+* `userId` references `users` table
+* `questionId` references `questions` table
 
 
 ## `tags table`
 | column names  | data type     | details|
 | ------------- |:-------------:| -----: |
 | id            | integer       | PK, not null |
-| tagName       | string        | unique, not null |
+| tagName       | string(20)    | unique, not null |
 | createdAt     | datetime      | not null |
 | updatedAt     | datetime      | not null |
 
