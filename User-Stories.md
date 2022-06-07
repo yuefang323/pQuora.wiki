@@ -4,7 +4,7 @@
 
 **Acceptance Criteria**
 - [ ] At the splash page, I would like to Sign up with Pquora to access the functionalities.
-- [ ] I can click the Login button, which will direct me to sign up page.
+- [ ] I can click the Sign Up button, which will direct me to sign up page.
 - [ ] I need to fill out my username(unique), email(unique) and password.
 - [ ] At the bottom of sign up page, there is also a shortcut link to login page.
 - [ ] If the email or username is not unique, I get an error message saying it already exists.
