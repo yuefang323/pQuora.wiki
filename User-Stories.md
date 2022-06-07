@@ -107,8 +107,8 @@
 - [ ] Upon clicking the “Cancel” button, I’m back to the previous page and the answer remains the same.
 
 ## 4. Bonus Feature
-### 3.1) Tags 
-### 3.2) Search
+### 4.1) Tags 
+### 4.2) Search
 
 
 
