@@ -17,7 +17,7 @@
 | id            | integer       | not null, PK |
 | content       | text          | not null |
 | ownerId       | integer       | not null, foreign key |
-| tagId         | integer       | not null, foreign key |
+| tagId         | integer       | foreign key |
 | createdAt     | datetime      | not null |
 | updatedAt     | datetime      | not null |
 * `ownerId` references `users` table
