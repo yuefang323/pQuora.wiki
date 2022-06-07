@@ -4,7 +4,7 @@
 | column names  | data type     | details|
 | ------------- |:--------------| :------|
 | id            | integer       | not null, PK |
-| userName      | string(4, 30) | not null, unique |
+| userName      | string(4, 40) | not null, unique |
 | email         | string(255)   | not null, unique |
 | hashedPassword| string(255)   | not null |
 | createdAt     | datetime      | not null |
