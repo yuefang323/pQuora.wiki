@@ -1,4 +1,4 @@
-![pquora_db](https://user-images.githubusercontent.com/94598069/172266425-efb9d0ca-3f93-4a63-947c-420b16193610.jpg)
+<img width="791" alt="pquora_db" src="https://user-images.githubusercontent.com/94598069/173244029-40504cc8-fdde-4ad6-b892-e67bfbe05d71.png">
 
 ## `users table`
 | column names  | data type     | details|
@@ -28,7 +28,7 @@
 | column names  | data type     | details|
 | ------------- |:--------------| :------|
 | id            | integer       | not null, PK |
-| answer        | text          | not null |
+| content       | text          | not null |
 | userId        | integer       | not null, foreign key |
 | questionId    | integer       | not null, foreign key |
 | createdAt     | datetime      | not null |
